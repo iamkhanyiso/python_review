@@ -101,7 +101,7 @@ A command-line programme that combines all 8 topics into one real-world applicat
 
 ## Session Recording
 
-The review session recording is available on Google Classroom under the Week 3 materials.
+The review session recording is not available on Google Classroom as it was corrupted.
 
 ---
 
